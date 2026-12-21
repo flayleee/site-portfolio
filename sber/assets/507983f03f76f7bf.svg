@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="27.5536" viewBox="0 0 24 27.5536" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="checkerboard.shield" filter="url(#filter0_d_0_38)">
+<path id="checkerboard.shield_2" d="M5.63421 13.2104C5.63421 15.9526 7.1409 17.0299 11.4651 19.3954C11.661 19.5008 11.8644 19.5536 11.9925 19.5536C12.1281 19.5536 12.3315 19.5008 12.5273 19.3954C16.8516 17.0374 18.3583 15.9526 18.3583 13.2104V7.50753C18.3583 6.61858 18.0117 6.30218 17.2659 5.98577C16.4297 5.6317 13.6046 4.63728 12.7759 4.36607C12.5349 4.2832 12.2486 4.23047 11.9925 4.23047C11.7439 4.23047 11.4576 4.29827 11.209 4.36607C10.3878 4.59208 7.56278 5.63923 6.72656 5.98577C5.98075 6.29464 5.63421 6.61858 5.63421 7.50753V13.2104ZM7.04297 12.9241V11.7037H11.9925V5.64676C12.1055 5.64676 12.2185 5.66936 12.3842 5.72963C13.4012 6.12891 15.5483 6.88979 16.6783 7.2966C16.8892 7.37193 16.942 7.48493 16.942 7.74861V11.7037H11.9925V17.9715C11.887 17.9715 11.7815 17.9339 11.5631 17.7983C8.11272 15.704 7.04297 15.1314 7.04297 12.9241Z" fill="#AAAAAA"/>
+</g>
+<defs>
+<filter id="filter0_d_0_38" x="-4" y="0" width="32" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_38"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_38" result="shape"/>
+</filter>
+</defs>
+</svg>
